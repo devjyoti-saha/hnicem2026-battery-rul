@@ -1,0 +1,8 @@
+# Python 3.11. Install the CPU build of torch first:
+#   pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
+numpy==2.4.6
+pandas==3.1.1
+scipy==1.17.1
+scikit-learn==1.9.1
+xgboost==3.2.0
+matplotlib

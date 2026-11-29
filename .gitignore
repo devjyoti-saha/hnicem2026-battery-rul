@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+data/HNEI/HNEI_*_features.csv
+data/NASA/*.mat
+results_v2/
+results_eol/
+smoke/
